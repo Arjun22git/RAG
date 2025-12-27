@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/Codebase/" />
+  <Folder Name="/Codebase/Src/" />
+  <Folder Name="/Codebase/Src/Core/">
+    <Project Path="Src/Core/Application/Application.csproj" />
+    <Project Path="Src/Core/Domain/Domain.csproj" />
+  </Folder>
+  <Folder Name="/Codebase/Src/Infrastructures/">
+    <Project Path="Src/Infrastructures/Infrastructure/Infrastructure.csproj" />
+    <Project Path="Src/Infrastructures/Persistence/Persistence.csproj" />
+  </Folder>
+  <Folder Name="/Codebase/Src/Presentation/">
+    <Project Path="Src/Presentation/API.Core/API.Core.csproj" />
+  </Folder>
+</Solution>
